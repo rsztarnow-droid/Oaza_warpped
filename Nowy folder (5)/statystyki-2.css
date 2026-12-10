@@ -1,0 +1,19 @@
+.role-breakdown{grid-column:1/-1;width:100%;display:grid;gap:0;text-align:left}.role-row{display:grid;grid-template-columns:52px 1fr;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #ffffff30;font:600 clamp(13px,3.8vw,17px)/1.25 Arial,sans-serif}.role-row strong{color:var(--accent);font-size:clamp(23px,6vw,32px);font-weight:900;font-variant-numeric:tabular-nums}.role-comment{font:italic 16px/1.35 Georgia,serif;margin:12px 0 0;color:var(--fg)}.stage .content:has(.role-breakdown){gap:9px;padding:15px 0}.stage .content:has(.role-breakdown) .art{height:clamp(85px,19dvh,145px)}@media(max-height:650px){.role-row{padding:5px 0}.role-comment{font-size:14px}}
+/* Końcowy ekran: opcje udostępniania tej samej karty PNG. */
+.stage.story-stage{height:auto;min-height:0;padding-bottom:66px}
+.story-stage #story-status{margin:0!important;min-height:0!important}
+.story-stage #story-status:empty{display:none}
+.story-social[hidden],.story-social-help[hidden]{display:none}
+.story-social{padding:14px 0 4px;line-height:1.35}
+.story-social h2{margin:0 0 4px;font-size:clamp(17px,5vw,21px)}
+.story-social p{margin:0 0 9px;color:inherit;font-size:14px}
+.story-network-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.story-network{min-height:54px;padding:8px 3px;border:1px solid #fff4d8;border-radius:12px;background:#1a3b2e;color:#fff4d8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:700 clamp(11px,3.2vw,14px)/1.1 Arial,sans-serif;cursor:pointer}
+.story-network svg{height:20px;width:20px}
+.story-network:hover{background:#285443}
+.story-network:focus-visible,.story-actions-row a:focus-visible{outline:2px solid #13251b;outline-offset:2px}
+.story-network:disabled{opacity:.68}
+.story-social-help{background:#fff4d8;color:#112c24;margin-top:8px;padding:10px 11px;border-radius:12px}
+.story-social-help p{margin:0 0 6px}
+.story-actions-row{display:flex;flex-wrap:wrap;column-gap:13px;row-gap:4px}
+.story-actions-row a{display:inline-flex;align-items:center;min-height:38px;color:#1a4c38;font-size:14px;font-weight:800;text-underline-offset:2px}
