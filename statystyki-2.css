@@ -17,3 +17,14 @@
 .story-social-help p{margin:0 0 6px}
 .story-actions-row{display:flex;flex-wrap:wrap;column-gap:13px;row-gap:4px}
 .story-actions-row a{display:inline-flex;align-items:center;min-height:38px;color:#1a4c38;font-size:14px;font-weight:800;text-underline-offset:2px}
+
+.stage.layout8 .eyebrow{font-size:clamp(14px,4vw,20px);letter-spacing:.5px}.stage.layout8 .unit{font-family:Arial,sans-serif;font-style:normal;color:var(--fg);font-size:clamp(26px,7.5vw,43px);line-height:1.15}.stage.layout8 .unit em{display:block;color:var(--accent);font-family:Georgia,serif;font-size:1.25em}.save-fallback{padding:12px;border:1px solid #fff4d840;border-radius:12px;font-size:14px}.save-fallback a{color:inherit;text-decoration:underline}.story{-webkit-touch-callout:default;user-select:auto}.stage{min-height:calc(100dvh - 28px)}
+/* V26: musical accents, only statistics; no automatic page changes. */
+.stage[data-music="calm"] .content{animation:owCalm 1.15s var(--beat-delay,0ms) both ease-out}.stage[data-music="cinematic"] .content{animation:owFilm .75s var(--beat-delay,0ms) both cubic-bezier(.15,.7,.25,1)}.stage[data-music="rock"] .content{animation:owRock .48s var(--beat-delay,0ms) both cubic-bezier(.2,.8,.3,1)}
+.stage[data-music="calm"] .art{animation-duration:5s}.stage[data-music="rock"] .art{animation-duration:1.9s}
+@keyframes owCalm{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}@keyframes owFilm{from{opacity:0;transform:scale(.94) translateY(14px)}to{opacity:1;transform:none}}@keyframes owRock{0%{opacity:0;transform:scale(.92)}65%{opacity:1;transform:scale(1.025)}100%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.stage[data-music] .content{animation:none!important}}
+
+.stage[data-highlight="true"][data-music="cinematic"] .num{animation:owAccentFilm .85s calc(var(--beat-delay,0ms) + 180ms) both ease-out}.stage[data-highlight="true"][data-music="rock"] .num{animation:owAccentRock .52s var(--beat-delay,0ms) both ease-out}
+@keyframes owAccentFilm{0%{opacity:.6;filter:drop-shadow(0 0 0 transparent)}65%{opacity:1;filter:drop-shadow(0 0 12px var(--accent))}100%{opacity:1;filter:none}}@keyframes owAccentRock{0%{transform:scale(.88)}60%{transform:scale(1.09)}100%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.stage[data-highlight] .num{animation:none!important}}
